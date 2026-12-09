@@ -17,14 +17,12 @@ A chat assistant with a green retro terminal screen. It runs on your own compute
 
 ## Screenshot
 
-<img width="1902" height="917" alt="Screenshot 2026-12-09 035740" src="https://github.com/user-attachments/assets/707de8b2-3a3b-433f-aae2-9c8e8288c192" />
+<img width="1917" height="920" alt="Screenshot 2026-12-09 041258" src="https://github.com/user-attachments/assets/078f8505-24c9-4bda-add9-f8dcb9eac12e" />
+
 
 ## Demo video
 
-
-https://github.com/user-attachments/assets/c622f3c6-8782-4a76-bc12-de97013e7b74
-
-
+https://github.com/user-attachments/assets/7667c8da-f968-4ed8-8eb7-2098c88d3885
 
 ## Built with
 
