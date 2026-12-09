@@ -20,7 +20,11 @@ A chat assistant with a green retro terminal screen. It runs on your own compute
 <img width="1902" height="917" alt="Screenshot 2026-12-09 035740" src="https://github.com/user-attachments/assets/707de8b2-3a3b-433f-aae2-9c8e8288c192" />
 
 ## Demo video
-Uploading தனக்குரிய bot - Brave 2026-12-09 03-59-15.mp4…
+
+
+https://github.com/user-attachments/assets/c622f3c6-8782-4a76-bc12-de97013e7b74
+
+
 
 ## Built with
 
